@@ -1,0 +1,89 @@
+body {
+   margin: 0;
+   padding: 0;
+   font-family: Arial, sans-serif;
+   background-color: #e6f2ff; /* light blue background */
+   color: #222;
+   line-height: 1.6;
+ } 
+   
+   
+   main {
+   max-width: 850px;
+   margin: auto;
+   padding: 3rem 2rem;
+   background-color: #ffffff;
+   }
+   
+   
+   /* Main title */
+   h1 {
+   font-family: Georgia, serif;
+   text-align: center;
+   font-size: 2.5rem;
+   margin-bottom: 2rem;
+   letter-spacing: 0.05em;
+   }
+   
+   
+   /* Section headings */
+   h2 {
+   font-family: Georgia, serif;
+   font-size: 1.5rem;
+   margin-top: 2.5rem;
+   border-bottom: 2px solid #ddd;
+   padding-bottom: 0.3rem;
+   }
+   
+   
+   /* Paragraph text */
+   p {
+   font-size: 1rem;
+   margin: 1rem 0;
+   }
+   
+   
+   /* Highlight first line slightly */
+   p::first-letter {
+   font-size: 1.5rem;
+   font-weight: bold;
+   }
+   
+   
+   /* Article block */
+   article {
+   margin-top: 2rem;
+   padding-left: 1rem;
+   border-left: 4px solid #555;
+   }
+   
+   
+   /* Emphasis */
+   strong {
+   color: #000;
+   }
+   
+   
+   em {
+   color: #555;
+   }
+   
+   
+   footer {
+   text-align: center;
+   font-size: 0.85rem;
+   color: #666;
+   margin-top: 4rem;
+   }
+   
+   
+   @media (max-width: 600px) {
+   main {
+   padding: 2rem 1.2rem;
+   }
+   
+   
+   h1 {
+   font-size: 2rem;
+   }
+   }
